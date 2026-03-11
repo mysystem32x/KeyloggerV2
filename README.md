@@ -121,17 +121,10 @@ This tool is for **educational purposes only**. Misuse of this software for ille
 - Fakes Windows system names
 
 ---
-
-## 💰 **Payment & Crypto**
-- Accepting USDT (TRC20/ERC20), BTC
-- P2P exchange available
-- Contact for pricing: $500 complete package
-
----
-
+`
 ## 📞 **Contact**
-- Telegram: [https://t.me/rhytm7]
-- Discord: [https://discordapp.com/users/742344719572533249]
+- Telegram: **https://t.me/rhytm7**
+- Discord: **https://discordapp.com/users/742344719572533249**
 ---
 
 ## ⭐ **Support**
